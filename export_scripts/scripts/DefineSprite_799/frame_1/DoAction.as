@@ -1,0 +1,2 @@
+buy.number = number;
+stop();
